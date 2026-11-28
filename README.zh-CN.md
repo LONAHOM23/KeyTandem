@@ -1,6 +1,24 @@
-# KeyTandem
+<p align="center">
+  <img src="docs/images/keytandem-icon.png" width="96" height="96" alt="">
+</p>
 
-[English](README.md) · [繁體中文](README.zh-TW.md) · 简体中文
+<h1 align="center">KeyTandem</h1>
+
+<p align="center"><strong>切换 App，输入法跟着换。</strong></p>
+
+<p align="center">
+  <a href="https://github.com/LONAHOM23/KeyTandem/releases/latest"><strong>下载 Mac 版</strong></a><br>
+  免费开源 · macOS 13 及以上 · Apple Silicon 和 Intel
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · 简体中文
+</p>
+
+<p align="center">
+  <img src="docs/images/app-rules.png" width="860" alt="KeyTandem 的 App 规则窗口，显示六个 App 的输入法和打开快捷键。"><br>
+  <sub>示例规则：Ableton Live → ABC · 微信 → 鼠须管</sub>
+</p>
 
 **让 Mac 按 App 自动切换输入法，用全局快捷键打开 App 和文件夹。**
 

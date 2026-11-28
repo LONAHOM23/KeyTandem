@@ -1,6 +1,24 @@
-# KeyTandem
+<p align="center">
+  <img src="docs/images/keytandem-icon.png" width="96" height="96" alt="">
+</p>
 
-[English](README.md) · 繁體中文 · [简体中文](README.zh-CN.md)
+<h1 align="center">KeyTandem</h1>
+
+<p align="center"><strong>切換 App，輸入法跟著換。</strong></p>
+
+<p align="center">
+  <a href="https://github.com/LONAHOM23/KeyTandem/releases/latest"><strong>下載 Mac 版</strong></a><br>
+  免費開源 · macOS 13 以上 · Apple Silicon 與 Intel
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> · 繁體中文 · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/app-rules.png" width="860" alt="KeyTandem 的 App 規則視窗，顯示六個 App 的輸入法和開啟快捷鍵。"><br>
+  <sub>示範規則：Ableton Live → ABC · 微信 → 鼠鬚管</sub>
+</p>
 
 KeyTandem 是一款讓 Mac 自動切換輸入法的原生選單列工具，也能用全域快捷鍵開啟常用 App 和資料夾。想在 Mac 不同 App 使用不同輸入法？例如在微信用中文、回到編輯器用 ABC，只要各自設定一條規則，切換 App 時就會套用對應的輸入法。
 

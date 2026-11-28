@@ -1,6 +1,24 @@
-# KeyTandem
+<p align="center">
+  <img src="docs/images/keytandem-icon.png" width="96" height="96" alt="">
+</p>
 
-English · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md)
+<h1 align="center">KeyTandem</h1>
+
+<p align="center"><strong>Switch apps. Your input method follows.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/LONAHOM23/KeyTandem/releases/latest"><strong>Download for Mac</strong></a><br>
+  Free and open source · macOS 13+ · Apple Silicon &amp; Intel
+</p>
+
+<p align="center">
+  English · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/app-rules.png" width="860" alt="KeyTandem's App Rules window showing input sources and launch shortcuts for six apps."><br>
+  <sub>Example rules: Ableton Live → ABC · WeChat → Squirrel</sub>
+</p>
 
 **A macOS automatic input source switcher with global shortcuts for apps and folders.**
 
