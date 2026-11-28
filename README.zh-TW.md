@@ -74,6 +74,10 @@ log show --last 10m --info --predicate 'process == "KeyTandem" AND category == "
 
 日誌由系統管理；輸入法變更通知不能直接判定是使用者手動切換還是系統切換。此版本保留原有重試時序，尚未宣稱修復特定 App 中的偶發切換問題。
 
+## 開發者
+
+LonaHom · [GitHub](https://github.com/LONAHOM23) · [YouTube](https://www.youtube.com/@LonaHom) · [小紅書](https://xhslink.cn/o/7ncB6esZNYj) · [Instagram](https://www.instagram.com/lonahom/)
+
 ## 授權
 
 KeyTandem 採用 [MIT 授權](LICENSE)。

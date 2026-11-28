@@ -44,6 +44,10 @@ Tests use temporary settings. Some tests need a macOS GUI session to read applic
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for bug reports and diagnostics.
 
+## Developer
+
+LonaHom · [GitHub](https://github.com/LONAHOM23) · [YouTube](https://www.youtube.com/@LonaHom) · [Xiaohongshu](https://xhslink.cn/o/7ncB6esZNYj) · [Instagram](https://www.instagram.com/lonahom/)
+
 ## License
 
 KeyTandem is available under the [MIT License](LICENSE).
