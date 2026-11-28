@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+/dist/
+/preview/
+/*.zip
+/Resources/KeyLocale-icon.png
+/Resources/AppIcon.iconset/
+
+.env
+.env.*
