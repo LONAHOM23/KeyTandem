@@ -2,7 +2,7 @@
 
 English · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md)
 
-**Per-app input source switching and global shortcuts for apps and folders on macOS.**
+**A macOS automatic input source switcher with global shortcuts for apps and folders.**
 
 KeyTandem lives in your Mac’s menu bar. Jump to an app with a shortcut and have its preferred input source ready when you arrive, or use another shortcut to open a folder you reach for every day.
 
@@ -18,14 +18,16 @@ The release build is ad-hoc signed, not Developer ID signed or notarized. If mac
 
 ## What it does
 
-- Selects an input source for each configured app. Unconfigured apps keep the current source. The list comes from macOS and isn't limited to ABC or Squirrel.
+- Lets you set up macOS per-app input method rules: for example, choose Squirrel for a chat app and ABC for an editor. The list comes from macOS and isn't limited to those two options. Unconfigured apps keep the current source.
 - Opens or focuses apps and opens folders with global keyboard shortcuts. Pressing an app's shortcut while it's already in front hides it.
 - Shows cumulative counts for automatic input source switches, app opens, and folder opens.
 - Offers English, Traditional Chinese, and Simplified Chinese. Rules and counts are stored locally. Accessibility permission isn't required.
 
+KeyTandem also works as an automatic keyboard layout switcher for Mac: choose an enabled, selectable layout in an app rule, and KeyTandem applies it when that app comes to the front.
+
 ## Input source switching and macOS
 
-If an app returns to the last input source used in a specific document, macOS may be overriding the app rule. In **System Settings → Keyboard → Text Input → Input Sources → Edit… → All Input Sources**, turn off **Automatically switch to a document's input source** if you want the app rule to take precedence. This does not turn off manual switching with Control–Space. See [Apple's input source guide](https://support.apple.com/guide/mac-help/mchl84525d76/mac).
+If an app returns to the last input source used in a specific document, macOS may be overriding the app rule. In **System Settings → Keyboard → Text Input → Input Sources → Edit… → All Input Sources**, turn off **Automatically switch to a document's input source** if you want the app rule to take precedence. You can still use Control–Space to switch manually with the macOS input method switcher. See [Apple's input source guide](https://support.apple.com/guide/mac-help/mchl84525d76/mac).
 
 Rules are per app, not per website or per document. Not every third-party input method has been tested, and the shortcut checker may not detect every conflict with other tools.
 
