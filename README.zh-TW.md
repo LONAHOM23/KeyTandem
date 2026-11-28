@@ -1,6 +1,6 @@
 # KeyTandem
 
-[English](README.md) · 繁體中文
+[English](README.md) · 繁體中文 · [简体中文](README.zh-CN.md)
 
 原生 macOS 選單列工具：切換應用程式時自動選對輸入法，也能用全域快捷鍵開啟常用 App 和資料夾。
 
