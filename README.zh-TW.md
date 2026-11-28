@@ -2,11 +2,11 @@
 
 [English](README.md) · 繁體中文
 
-原生 macOS 選單列工具：切換應用程式時自動選對輸入法，也能用全域快捷鍵開啟常用 App 和資料夾。原名 KeyLocale。
+原生 macOS 選單列工具：切換應用程式時自動選對輸入法，也能用全域快捷鍵開啟常用 App 和資料夾。
 
 ## 安裝
 
-需要 macOS 13 以上，支援 Intel 和 Apple Silicon。從 [GitHub Releases](https://github.com/LONAHOM23/KeyTandem/releases) 下載 `KeyTandem-1.0.0.zip`，解壓縮後將 `KeyTandem.app` 拖到「應用程式」並開啟，再從選單列選擇「管理規則⋯」。若你用過 KeyLocale，請先結束舊版，不要同時執行兩個版本。規則、快捷鍵、介面語言和統計沿用原設定，不需匯入。
+需要 macOS 13 以上，支援 Intel 和 Apple Silicon。從 [GitHub Releases](https://github.com/LONAHOM23/KeyTandem/releases) 下載 `KeyTandem-1.0.0.zip`，解壓縮後將 `KeyTandem.app` 拖到「應用程式」並開啟，再從選單列選擇「管理規則⋯」。
 
 發布成品使用臨時簽名，未經 Developer ID 簽名及 Apple 公證。若 macOS 顯示安全提示，請先確認檔案來源，再參考 [Apple 的開啟 App 說明](https://support.apple.com/zh-tw/102445)。
 
@@ -60,7 +60,7 @@ App 和資料夾頁面共用頂部工具列，搜尋框會隨分頁切換，各�
 ./scripts/build-app.sh
 ```
 
-成品位於 `dist/KeyTandem.app`，包含 Apple Silicon（arm64）和 Intel（x86_64）。建置不會替換「應用程式」內安裝的版本。舊 Bundle ID 與設定路徑刻意保留，以相容 KeyLocale。
+成品位於 `dist/KeyTandem.app`，包含 Apple Silicon（arm64）和 Intel（x86_64）。建置不會替換「應用程式」內安裝的版本。
 
 ## 測試與診斷
 
@@ -69,7 +69,7 @@ App 和資料夾頁面共用頂部工具列，搜尋框會隨分頁切換，各�
 輸入法診斷使用 macOS 系統日誌，記錄切換前後的輸入法 ID、App 識別碼、嘗試序號及系統返回碼，不記錄輸入文字。查詢最近 10 分鐘：
 
 ```sh
-log show --last 10m --info --predicate 'subsystem == "local.omnivorous.KeyLocale" AND category == "SwitchEngine"'
+log show --last 10m --info --predicate 'process == "KeyTandem" AND category == "SwitchEngine"'
 ```
 
 日誌由系統管理；輸入法變更通知不能直接判定是使用者手動切換還是系統切換。此版本保留原有重試時序，尚未宣稱修復特定 App 中的偶發切換問題。

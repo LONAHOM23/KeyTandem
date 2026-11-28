@@ -4,7 +4,7 @@ English · [繁體中文](README.zh-TW.md)
 
 **Per-app input source switching and global shortcuts for apps and folders on macOS.**
 
-Jump to an app with a shortcut and have its preferred input source ready when you arrive. Use another shortcut to open a folder you reach for every day. KeyTandem is a native menu bar app, formerly called KeyLocale.
+KeyTandem lives in your Mac’s menu bar. Jump to an app with a shortcut and have its preferred input source ready when you arrive, or use another shortcut to open a folder you reach for every day.
 
 ## Install
 
@@ -13,8 +13,6 @@ Requires macOS 13 or later. The universal build supports Apple Silicon and Intel
 1. Download `KeyTandem-1.0.0.zip` from [GitHub Releases](https://github.com/LONAHOM23/KeyTandem/releases), unzip it, and move `KeyTandem.app` to Applications.
 2. Open it and choose **Manage Rules…** from the KeyTandem menu bar icon.
 3. Use **Add Apps…** to choose an app, set its input source, and optionally assign a shortcut. To assign a folder shortcut, drag a folder into the **Folder Shortcuts** tab.
-
-Upgrading from KeyLocale? Quit the old app before opening KeyTandem. The bundle identifier and configuration location are unchanged, so your existing rules, shortcuts, language, and counts carry over. Don't run both copies at once.
 
 The release build is ad-hoc signed, not Developer ID signed or notarized. If macOS blocks a download, verify its origin and follow [Apple's guidance for opening apps](https://support.apple.com/en-us/102445).
 
@@ -40,7 +38,7 @@ On macOS with Xcode and a Swift 6 toolchain:
 swift test
 ```
 
-The build creates `dist/KeyTandem.app` without replacing an installed app. The original bundle identifier and settings directory are kept for upgrades from KeyLocale. The Swift module is still named `KeyLocale`.
+The build creates `dist/KeyTandem.app` without replacing an installed app.
 
 Tests use temporary settings. Some tests need a macOS GUI session to read application identities; they don't switch the real input source or open an app. Global shortcut tests temporarily register Control–Option–Shift–Command–9 without pressing it.
 

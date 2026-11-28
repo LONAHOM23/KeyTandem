@@ -7,7 +7,7 @@ When reporting an issue, include the KeyTandem version, macOS version, Mac archi
 If needed, collect recent switch diagnostics:
 
 ```sh
-log show --last 10m --info --predicate 'subsystem == "local.omnivorous.KeyLocale" AND category == "SwitchEngine"'
+log show --last 10m --info --predicate 'process == "KeyTandem" AND category == "SwitchEngine"'
 ```
 
-The legacy subsystem name is intentional. Logs include app and input source identifiers, not typed text. Review them before sharing, and remove any private paths or unrelated app identifiers. Do not attach personal configuration files, backups, or signing credentials.
+Logs include app and input source identifiers, not typed text. Review them before sharing, and remove any private paths or unrelated app identifiers. Do not attach personal configuration files, backups, or signing credentials.

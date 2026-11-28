@@ -1,9 +1,9 @@
-KeyTandem 1.0.0（原名 KeyLocale）
+KeyTandem 1.0.0
 
 繁體中文
 
 需要 macOS 13 以上，支援 Intel 和 Apple Silicon。
-解壓縮後，將 KeyTandem.app 拖到「應用程式」資料夾。若從 KeyLocale 升級，請先結束舊版；原有設定可延續，不要同時執行兩版。
+解壓縮後，將 KeyTandem.app 拖到「應用程式」資料夾並開啟。
 在選單列打開「管理規則…」，可在視窗右上角選擇介面語言。
 
 要讓 KeyTandem 依 App 規則切換輸入法：
@@ -16,7 +16,7 @@ KeyTandem 1.0.0（原名 KeyLocale）
 简体中文
 
 需要 macOS 13 或更高版本，支持 Intel 和 Apple Silicon。
-解压后，将 KeyTandem.app 拖到「应用程序」文件夹。如果从 KeyLocale 升级，请先退出旧版；原有设置可以保留，不要同时运行两个版本。
+解压后，将 KeyTandem.app 拖到「应用程序」文件夹并打开。
 在菜单栏打开「管理规则…」，可在窗口右上角选择界面语言。
 
 要让 KeyTandem 按 App 规则切换输入法：
@@ -29,9 +29,7 @@ KeyTandem 1.0.0（原名 KeyLocale）
 English
 
 Requires macOS 13 or later, on Intel or Apple Silicon.
-Unzip the archive and drag KeyTandem.app into Applications. If upgrading from
-KeyLocale, quit the old app first. Existing settings carry over; don't run
-both versions at once.
+Unzip the archive, move KeyTandem.app to Applications, and open it.
 In the KeyTandem menu bar menu, choose Manage Rules (管理規則…).
 Use the language menu in the upper-right corner to choose English.
 
