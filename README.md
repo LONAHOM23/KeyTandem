@@ -6,6 +6,8 @@
 
 <p align="center"><strong>Switch apps. Your input method follows.</strong></p>
 
+<p align="center">Mac 自動切換輸入法：為不同 App 指定輸入法，也能用全域快捷鍵開啟 App 和資料夾。</p>
+
 <p align="center">
   <a href="https://github.com/LONAHOM23/KeyTandem/releases/latest"><strong>Download for Mac</strong></a><br>
   Free and open source · macOS 13+ · Apple Silicon &amp; Intel
